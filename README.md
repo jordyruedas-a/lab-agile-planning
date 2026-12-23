@@ -9,6 +9,17 @@ It contains no application code. The primary focus of this lab was to explore an
 **Contents:** GitHub Issue templates and configuration files.
 
 <!-- instalador -->
+
+<!-- demo -->
+## Así se ve
+
+La plantilla de **historia de usuario** que aparece al crear un *issue* nuevo en GitHub (`New issue → User Story`):
+
+<img src="docs/media/01-plantilla-historia-de-usuario.png" alt="Plantilla de historia de usuario" width="560">
+
+Se llena con rol, necesidad y beneficio, los detalles y los criterios de aceptación en formato Gherkin (Dado / Cuando / Entonces).
+<!-- /demo -->
+
 ## Instalación en una PC nueva (sin Claude ni nada previo)
 
 1. Descarga el repositorio (`Code` → `Download ZIP`, descomprime) o clónalo con `git clone`.
